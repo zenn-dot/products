@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Product list with cart</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body {
+      padding: 20px;
+    }
+
+
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+      width: 900px;
+      height: 900px;
+      /* background-color: aquamarine; */
+      gap: 15px;
+    }
+
+    .box1 {
+      grid-column: 1/2;
+      grid-row: 1/2;
+    }
+
+    .box img {
+      width: 300px;
+      border-radius: 10px;
+    }
+
+    button {
+      background-color: hsl(14, 86%, 42%);
+      border: none;
+      border-radius: 50px;
+    }
+
+    .add {
+      display: flex;
+      justify-content: space-between;
+      width: 150px;
+      height: 30px;
+      background-color: hsl(14, 86%, 42%);
+      border-radius: 50px;
+      color: white;
+      align-items: center;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Desserts</h2>
+  <div class="container">
+    <div class="box box1">
+      <img src="image-waffle-desktop.jpg">
+      <div class="add">
+        <button class="minus-btn">
+          <img src="icon-decrement-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+        <span class="count">1</span>
+        <button class="plus-btn">
+          <img src="icon-increment-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+      </div>
+      <span>Waffle</span>
+      <h4>Waffle with Berries</h4>
+      <p>6.50</p>
+    </div>
+    <div class="box box2">
+      <img src="image-creme-brulee-desktop.jpg">
+      <div class="add">
+        <button class="minus-btn">
+          <img src="icon-decrement-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+        <span class="count">1</span>
+        <button class="plus-btn">
+          <img src="icon-increment-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+      </div>
+      <span>Crème Brûlée</span>
+      <h4>Vanilla Bean Crème Brûlée</h4>
+      <p>7.00</p>
+    </div>
+    <div class="box box3">
+      <img src="image-macaron-desktop.jpg">
+      <div class="add">
+        <button class="minus-btn">
+          <img src="icon-decrement-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+        <span class="count">1</span>
+        <button class="plus-btn">
+          <img src="icon-increment-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+      </div>
+      <span>Macaron</span>
+      <h4> Macaron Mix of Five</h4>
+      <p>8.00</p>
+    </div>
+    <div class="box box4">
+      <img src="image-tiramisu-desktop.jpg">
+      <div class="add">
+        <button class="minus-btn">
+          <img src="icon-decrement-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+        <span class="count">1</span>
+        <button class="plus-btn">
+          <img src="icon-increment-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+      </div>
+      <span>Tiramisu</span>
+      <h4>Classic Tiramisu</h4>
+      <p>5.50</p>
+    </div>
+    <div class="box box5">
+      <img src="image-baklava-desktop.jpg">
+      <div class="add">
+        <button class="minus-btn">
+          <img src="icon-decrement-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+        <span class="count">1</span>
+        <button class="plus-btn">
+          <img src="icon-increment-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+      </div>
+      <span>Baklava</span>
+      <h4>Pistachio Baklava</h4>
+      <p>4.00</p>
+    </div>
+    <div class="box box6">
+      <img src="image-meringue-desktop.jpg">
+      <div class="add">
+        <button class="minus-btn">
+          <img src="icon-decrement-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+        <span class="count">1</span>
+        <button class="plus-btn">
+          <img src="icon-increment-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+      </div>
+      <span>Pie</span>
+      <h4>Lemon Meringue Pie</h4>
+      <p>5.00</p>
+    </div>
+    <div class="box box7">
+      <img src="image-cake-desktop.jpg">
+      <div class="add">
+        <button class="minus-btn">
+          <img src="icon-decrement-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+        <span class="count">1</span>
+        <button class="plus-btn">
+          <img src="icon-increment-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+      </div>
+      <span>Cake</span>
+      <h4>Red Velvet Cake</h4>
+      <p>4.50</p>
+    </div>
+    <div class="box box8">
+      <img src="image-brownie-desktop.jpg">
+      <div class="add">
+        <button class="minus-btn">
+          <img src="icon-decrement-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+        <span class="count">1</span>
+        <button class="plus-btn">
+          <img src="icon-increment-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+      </div>
+      <span>Brownie</span>
+      <h4>Salted Caramel Brownie</h4>
+      <p>4.50</p>
+    </div>
+    <div class="box box9">
+      <img src="image-panna-cotta-desktop.jpg">
+      <div class="add">
+        <button class="minus-btn">
+          <img src="icon-decrement-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+        <span class="count">1</span>
+        <button class="plus-btn">
+          <img src="icon-increment-quantity.svg" style="width: 15px; height: 15px;">
+        </button>
+      </div>
+      <span>Panna Cotta</span>
+      <h4>Vanilla Panna Cotta</h4>
+      <p>6.50</p>
+    </div>
+  </div>
+
+
+  <script>
+    const plusButtons = document.querySelectorAll('.plus-btn');
+    const minusButtons = document.querySelectorAll('.minus-btn');
+
+    plusButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const countSpan = button.parentElement.querySelector('.count');
+        let count = parseInt(countSpan.textContent);
+        count++;
+        countSpan.textContent = count;
+      });
+    });
+
+    minusButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const countSpan = button.parentElement.querySelector('.count');
+        let count = parseInt(countSpan.textContent);
+        if (count > 1) {
+          count--;
+          countSpan.textContent = count;
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
